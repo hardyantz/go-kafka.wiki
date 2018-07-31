@@ -35,7 +35,7 @@ open different new terminal, go to kafka folder and run / type
 ``` 
 $ ./bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic test 
 ```
-## run producers
+### run producers
 open different new terminal, go to kafka folder and run / type
 ```
 $ ./bin/kafka-console-producer.sh --broker-list localhost:9092 --topic test
@@ -62,11 +62,12 @@ the syntax is the same in the consumer but added `--from-beginning`
 $ ./bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic test --from-beginning
 ```
 
-## run consumer with specific offset message
+### run consumer with specific offset message
 you can get message in specified offset just add `--offset <offset>` 
 in case we want to retrieve message from offset 1 (in kafka, offset start from 0)
 ``` 
 $ ./bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic test --offset 1 --partition 0
 ```
 
+cheers,
 hope you like it. 
