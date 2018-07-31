@@ -1,1 +1,1 @@
-Welcome to the go-kafka wiki!
+this post is for beginner who want to learn basic kafka with golang. far from advance. 
